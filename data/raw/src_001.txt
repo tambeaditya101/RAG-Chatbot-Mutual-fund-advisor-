@@ -12,7 +12,7 @@ Launch Date: 01-Jan-2013
 === Key Metrics ===
 Expense Ratio: 0.98%
 Exit Load: Exit load of 1% if redeemed within 1 year
-NAV: 1287.568 (as of 02-Dec-2026)
+NAV: 1286.73 (as of 03-Dec-2026)
 AUM: ₹37466.3 crores
 Benchmark: NIFTY 100 TRI
 Benchmark Name: NIFTY 100 Total Return Index
@@ -58,6 +58,6 @@ Top Holdings:
   - Reliance Industries Ltd (Energy & Utilities, Equity): 3.12%
   - Bajaj Finserv Ltd (Financial, Equity): 2.93%
 
-Fund Returns: 1Y: 1.09%, 3Y: 9.55%, 5Y: 12.28%, Since Inception: 13.08%
+Fund Returns: 1Y: 1.31%, 3Y: 9.52%, 5Y: 12.45%, Since Inception: 13.08%
 Category Average: 1Y: 7.147399676288311%, 3Y: 15.067319511020838%, 5Y: 14.963175625273163%
-Rank Within Category: 1Y: 58%, 3Y: 52%, 5Y: 9%
+Rank Within Category: 1Y: 58%, 3Y: 52%, 5Y: 10%
