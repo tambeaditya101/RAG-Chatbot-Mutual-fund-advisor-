@@ -60,4 +60,4 @@ Top Holdings:
 
 Fund Returns: 1Y: 1.24%, 3Y: 8.83%, 5Y: 12.45%, Since Inception: 13.08%
 Category Average: 1Y: 7.147399676288311%, 3Y: 15.067319511020838%, 5Y: 14.963175625273163%
-Rank Within Category: 1Y: 58%, 3Y: 52%, 5Y: 9%
+Rank Within Category: 1Y: 59%, 3Y: 54%, 5Y: 9%
