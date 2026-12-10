@@ -12,8 +12,8 @@ Launch Date: 01-Jan-2013
 === Key Metrics ===
 Expense Ratio: 0.73%
 Exit Load: Exit load of 1% if redeemed within 1 year.
-NAV: 234.93 (as of 09-Dec-2026)
-AUM: ₹100687.07 crores
+NAV: 232.817 (as of 10-Dec-2026)
+AUM: ₹109847.79 crores
 Benchmark: NIFTY Midcap 150 TRI
 Benchmark Name: NIFTY Midcap 150 Total Return Index
 Riskometer: Moderately High
@@ -46,17 +46,17 @@ Registrar: CAMS
 RTA Name: Cams
 
 Top Holdings:
-  - Repo (Unspecified, Repo): 7.02%
-  - The Federal Bank Ltd (Financial, Equity): 4.31%
-  - Ipca Laboratories Ltd (Healthcare, Equity): 3.47%
-  - AU Small Finance Bank Ltd (Financial, Equity): 3.47%
-  - Indian Bank (Financial, Equity): 3.17%
-  - Coforge Ltd (Technology, Equity): 3.17%
-  - Max Financial Services Ltd (Financial, Equity): 3.11%
-  - Glenmark Pharmaceuticals Ltd (Healthcare, Equity): 3.06%
-  - Balkrishna Industries Ltd (Consumer Discretionary, Equity): 2.95%
-  - Marico Ltd (Consumer Staples, Equity): 2.54%
+  - Repo (Unspecified, Repo): 6.04%
+  - The Federal Bank Ltd (Financial, Equity): 4.39%
+  - AU Small Finance Bank Ltd (Financial, Equity): 3.76%
+  - Max Financial Services Ltd (Financial, Equity): 3.4%
+  - Glenmark Pharmaceuticals Ltd (Healthcare, Equity): 3.39%
+  - Indian Bank (Financial, Equity): 3.22%
+  - Balkrishna Industries Ltd (Consumer Discretionary, Equity): 3.16%
+  - Coforge Ltd (Technology, Equity): 2.99%
+  - Ipca Laboratories Ltd (Healthcare, Equity): 2.9%
+  - Marico Ltd (Consumer Staples, Equity): 2.66%
 
-Fund Returns: 1Y: 5.83%, 3Y: 14.39%, 5Y: 18.86%, Since Inception: 19.3%
+Fund Returns: 1Y: 5.28%, 3Y: 14.1%, 5Y: 18.55%, Since Inception: 19.3%
 Category Average: 1Y: 1.9589569430918827%, 3Y: 21.621655585469462%, 5Y: 21.52750809939988%
-Rank Within Category: 1Y: 26%, 3Y: 16%, 5Y: 4%
+Rank Within Category: 1Y: 31%, 3Y: 17%, 5Y: 4%

@@ -12,8 +12,8 @@ Launch Date: 01-Jan-2013
 === Key Metrics ===
 Expense Ratio: 1.0%
 Exit Load: Exit load of 1% if redeemed within 1 year
-NAV: 1294.669 (as of 09-Dec-2026)
-AUM: ₹37466.3 crores
+NAV: 1286.265 (as of 10-Dec-2026)
+AUM: ₹41863.23 crores
 Benchmark: NIFTY 100 TRI
 Benchmark Name: NIFTY 100 Total Return Index
 Riskometer: Moderately High Riskometer
@@ -47,17 +47,17 @@ RTA Name: Cams
 Custodian: HDFC Bank
 
 Top Holdings:
-  - ICICI Bank Ltd (Financial, Equity): 10.3%
-  - Bharti Airtel Ltd (Technology, Equity): 7.23%
-  - HDFC Bank Ltd (Financial, Equity): 7.17%
-  - Kotak Mahindra Bank Ltd (Financial, Equity): 6.7%
-  - Titan Company Ltd (Consumer Discretionary, Equity): 4.88%
-  - Torrent Pharmaceuticals Ltd (Healthcare, Equity): 3.92%
-  - Axis Bank Ltd (Financial, Equity): 3.48%
-  - Repo (Unspecified, Repo): 3.48%
-  - Reliance Industries Ltd (Energy & Utilities, Equity): 3.12%
-  - Bajaj Finserv Ltd (Financial, Equity): 2.93%
+  - ICICI Bank Ltd (Financial, Equity): 10.36%
+  - HDFC Bank Ltd (Financial, Equity): 8.09%
+  - Bharti Airtel Ltd (Technology, Equity): 7.04%
+  - Kotak Mahindra Bank Ltd (Financial, Equity): 6.64%
+  - Titan Company Ltd (Consumer Discretionary, Equity): 4.64%
+  - Torrent Pharmaceuticals Ltd (Healthcare, Equity): 3.93%
+  - Axis Bank Ltd (Financial, Equity): 3.56%
+  - Reliance Industries Ltd (Energy & Utilities, Equity): 3.32%
+  - Bajaj Finserv Ltd (Financial, Equity): 2.96%
+  - Zomato Ltd (Technology, Equity): 2.76%
 
-Fund Returns: 1Y: 2.23%, 3Y: 8.55%, 5Y: 12.2%, Since Inception: 13.08%
+Fund Returns: 1Y: 2.01%, 3Y: 8.35%, 5Y: 12%, Since Inception: 13.08%
 Category Average: 1Y: 7.147399676288311%, 3Y: 15.067319511020838%, 5Y: 14.963175625273163%
-Rank Within Category: 1Y: 66%, 3Y: 55%, 5Y: 10%
+Rank Within Category: 1Y: 65%, 3Y: 55%, 5Y: 10%
