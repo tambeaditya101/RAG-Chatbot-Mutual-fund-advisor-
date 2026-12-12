@@ -13,12 +13,12 @@ Launch Date: 10-Dec-2021
 Expense Ratio: 0.94%
 Exit Load: Exit load of 1% if redeemed within 1 year.
 NAV: 20.482 (as of 11-Dec-2026)
-AUM: ₹19080.08 crores
+AUM: ₹21151.56 crores
 Benchmark: Nifty 500 Multicap 50:25:25 TRI
 Benchmark Name: Nifty 500 Multicap 50:25:25 Total Return Index
 Riskometer: Very High
 Groww Rating: 2/5
-Portfolio Turnover: 45%
+Portfolio Turnover: 42%
 Stamp Duty: 0.005% (from July 1st, 2020)
 
 === Investment Details ===
@@ -46,17 +46,17 @@ Registrar: Cams
 RTA Name: Cams
 
 Top Holdings:
-  - ICICI Bank Ltd (Financial, Equity): 3.96%
-  - HDFC Bank Ltd (Financial, Equity): 3.92%
-  - Bharti Airtel Ltd (Technology, Equity): 2.59%
-  - Reliance Industries Ltd (Energy & Utilities, Equity): 2.41%
-  - Zomato Ltd (Technology, Equity): 2.34%
-  - Axis Bank Ltd (Financial, Equity): 2.23%
+  - HDFC Bank Ltd (Financial, Equity): 4.46%
+  - ICICI Bank Ltd (Financial, Equity): 4.3%
+  - Bharti Airtel Ltd (Technology, Equity): 2.54%
+  - Zomato Ltd (Technology, Equity): 2.35%
+  - Axis Bank Ltd (Financial, Equity): 2.22%
   - Kotak Mahindra Bank Ltd (Financial, Equity): 2.17%
-  - Britannia Industries Ltd (Consumer Staples, Equity): 2.02%
-  - NTPC Ltd (Energy & Utilities, Equity): 1.82%
-  - State Bank of India (Financial, Equity): 1.81%
+  - State Bank of India (Financial, Equity): 2.09%
+  - Britannia Industries Ltd (Consumer Staples, Equity): 1.96%
+  - Reliance Industries Ltd (Energy & Utilities, Equity): 1.93%
+  - NTPC Ltd (Energy & Utilities, Equity): 1.74%
 
 Fund Returns: 1Y: 2.36%, 3Y: 9.86%, 5Y: 15.35%
 Category Average: 1Y: 0.9335697299333917%, 3Y: 18.54456924964367%
-Rank Within Category: 1Y: 36%, 3Y: 21%
+Rank Within Category: 1Y: 36%, 3Y: 21%, 5Y: 5%
