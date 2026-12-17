@@ -12,7 +12,7 @@ Launch Date: 01-Jan-2013
 === Key Metrics ===
 Expense Ratio: 0.79%
 Exit Load: Exit load of 1% if redeemed within 1 year
-NAV: 155.701 (as of 15-Dec-2026)
+NAV: 155.339 (as of 16-Dec-2026)
 AUM: ₹40825.89 crores
 Benchmark: BSE 250 SmallCap TRI
 Benchmark Name: BSE 250 SmallCap Total Return Index
@@ -58,6 +58,6 @@ Top Holdings:
   - Pearl Global Industries Ltd (Consumer Discretionary, Equity): 2.28%
   - Krishna Institute Of Medical Sciences Ltd (Healthcare, Equity): 2.13%
 
-Fund Returns: 1Y: -1.86%, 3Y: 6.61%, 5Y: 13.23%, Since Inception: 16.3%
+Fund Returns: 1Y: -1.27%, 3Y: 6.52%, 5Y: 13.36%, Since Inception: 16.3%
 Category Average: 1Y: -6.287113895986091%, 3Y: 19.69509809136353%, 5Y: 22.634728896983034%
-Rank Within Category: 1Y: 49%, 3Y: 35%, 5Y: 16%
+Rank Within Category: 1Y: 49%, 3Y: 35%, 5Y: 18%
