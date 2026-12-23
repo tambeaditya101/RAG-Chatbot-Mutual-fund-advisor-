@@ -12,7 +12,7 @@ Launch Date: 01-Jan-2013
 === Key Metrics ===
 Expense Ratio: 1.0%
 Exit Load: Exit load of 1% if redeemed within 1 year
-NAV: 1287.661 (as of 21-Dec-2026)
+NAV: 1279.109 (as of 22-Dec-2026)
 AUM: ₹41863.23 crores
 Benchmark: NIFTY 100 TRI
 Benchmark Name: NIFTY 100 Total Return Index
@@ -58,6 +58,6 @@ Top Holdings:
   - Bajaj Finserv Ltd (Financial, Equity): 2.96%
   - Zomato Ltd (Technology, Equity): 2.76%
 
-Fund Returns: 1Y: 1.35%, 3Y: 7.89%, 5Y: 13.02%, Since Inception: 13.08%
+Fund Returns: 1Y: 0.05%, 3Y: 7.49%, 5Y: 12.61%, Since Inception: 13.08%
 Category Average: 1Y: 7.147399676288311%, 3Y: 15.067319511020838%, 5Y: 14.963175625273163%
-Rank Within Category: 1Y: 59%, 3Y: 54%, 5Y: 9%
+Rank Within Category: 1Y: 58%, 3Y: 55%, 5Y: 9%
