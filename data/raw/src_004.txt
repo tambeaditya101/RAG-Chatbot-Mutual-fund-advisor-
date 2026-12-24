@@ -12,7 +12,7 @@ Launch Date: 10-Dec-2021
 === Key Metrics ===
 Expense Ratio: 0.94%
 Exit Load: Exit load of 1% if redeemed within 1 year.
-NAV: 20.208 (as of 22-Dec-2026)
+NAV: 20.256 (as of 23-Dec-2026)
 AUM: ₹21151.56 crores
 Benchmark: Nifty 500 Multicap 50:25:25 TRI
 Benchmark Name: Nifty 500 Multicap 50:25:25 Total Return Index
@@ -57,6 +57,6 @@ Top Holdings:
   - Reliance Industries Ltd (Energy & Utilities, Equity): 1.93%
   - NTPC Ltd (Energy & Utilities, Equity): 1.74%
 
-Fund Returns: 1Y: -0.03%, 3Y: 8.86%, 5Y: 15.41%
+Fund Returns: 1Y: 0.09%, 3Y: 8.93%, 5Y: 15.36%
 Category Average: 1Y: 0.9335697299333917%, 3Y: 18.54456924964367%
 Rank Within Category: 1Y: 36%, 3Y: 21%, 5Y: 5%
